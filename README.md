@@ -1,12 +1,12 @@
-[![Test](https://github.com/tiangolo/uwsgi-nginx-flask-docker/actions/workflows/test.yml/badge.svg)](https://github.com/tiangolo/uwsgi-nginx-flask-docker/actions/workflows/test.yml) [![Deploy](https://github.com/tiangolo/uwsgi-nginx-flask-docker/workflows/Deploy/badge.svg)](https://github.com/tiangolo/uwsgi-nginx-flask-docker/actions?query=workflow%3ADeploy)
+[![Test](https://github.com/tiangolo/-YouTube-/actions/workflows/test.yml/badge.svg)](https://github.com/tiangolo/-YouTube-/actions/workflows/test.yml) [![Deploy](https://github.com/tiangolo/-YouTube-/workflows/Deploy/badge.svg)](https://github.com/tiangolo/-YouTube-/actions?query=workflow%3ADeploy)
 
-## Supported tags and respective `Dockerfile` links
+# -YouTube-
 
-* [`python3.11`, `latest` _(Dockerfile)_](https://github.com/tiangolo/uwsgi-nginx-flask-docker/blob/master/docker-images/python3.11.dockerfile)
-* [`python3.10` _(Dockerfile)_](https://github.com/tiangolo/uwsgi-nginx-flask-docker/blob/master/docker-images/python3.10.dockerfile)
-* [`python3.9`, _(Dockerfile)_](https://github.com/tiangolo/uwsgi-nginx-flask-docker/blob/master/docker-images/python3.9.dockerfile)
-* [`python3.8`, _(Dockerfile)_](https://github.com/tiangolo/uwsgi-nginx-flask-docker/blob/master/docker-images/python3.8.dockerfile)
-* [`python3.7`, _(Dockerfile)_](https://github.com/tiangolo/uwsgi-nginx-flask-docker/blob/master/docker-images/python3.7.dockerfile)
+* [`python3.11`, `latest` _(Dockerfile)_](https://github.com/tiangolo/-YouTube-/blob/master/docker-images/python3.11.dockerfile)
+* [`python3.10` _(Dockerfile)_](https://github.com/tiangolo/-YouTube-/blob/master/docker-images/python3.10.dockerfile)
+* [`python3.9`, _(Dockerfile)_](https://github.com/tiangolo/-YouTube-/blob/master/docker-images/python3.9.dockerfile)
+* [`python3.8`, _(Dockerfile)_](https://github.com/tiangolo/-YouTube-/blob/master/docker-images/python3.8.dockerfile)
+* [`python3.7`, _(Dockerfile)_](https://github.com/tiangolo/-YouTube-/blob/master/docker-images/python3.7.dockerfile)
 
 ## Deprecated tags
 
@@ -61,7 +61,7 @@ It is very similar to **tiangolo/uwsgi-nginx-flask**, so you can still use many 
 
 ---
 
-**GitHub repo**: [https://github.com/tiangolo/uwsgi-nginx-flask-docker](https://github.com/tiangolo/uwsgi-nginx-flask-docker)
+**GitHub repo**: [https://github.com/tiangolo/-YouTube-](https://github.com/tiangolo/-YouTube-)
 
 **Docker Hub image**: [https://hub.docker.com/r/tiangolo/uwsgi-nginx-flask/](https://hub.docker.com/r/tiangolo/uwsgi-nginx-flask/)
 
@@ -137,15 +137,15 @@ Read more about it all in the [FastAPI documentation about: FastAPI in Container
 
 * **`python3.8`** tag: general Flask web application:
 
-[**example-flask-python3.8.zip**](https://github.com/tiangolo/uwsgi-nginx-flask-docker/releases/download/1.4.0/example-flask-python3.8.zip)
+[**example-flask-python3.8.zip**](https://github.com/tiangolo/-YouTube-/releases/download/1.4.0/example-flask-python3.8.zip)
 
 * **`python3.8`** tag: general Flask web application, structured as a package, for bigger Flask projects, with different submodules. Use it only as an example of how to import your modules and how to structure your own project:
 
-[**example-flask-package-python3.8.zip**](https://github.com/tiangolo/uwsgi-nginx-flask-docker/releases/download/1.4.0/example-flask-package-python3.8.zip)
+[**example-flask-package-python3.8.zip**](https://github.com/tiangolo/-YouTube-/releases/download/1.4.0/example-flask-package-python3.8.zip)
 
 * **`python3.8`** tag: `static/index.html` served directly in `/`, e.g. for [Vue](https://vuejs.org/), [React](https://reactjs.org/), [Angular](https://angular.io/), or any other Single-Page Application that uses a static `index.html`, not modified by Python:
 
-[**example-flask-python3.8-index.zip**](https://github.com/tiangolo/uwsgi-nginx-flask-docker/releases/download/1.4.0/example-flask-python3.8-index.zip)
+[**example-flask-python3.8-index.zip**](https://github.com/tiangolo/-YouTube-/releases/download/1.4.0/example-flask-python3.8-index.zip)
 
 ## General Instructions
 
@@ -354,7 +354,7 @@ In this scenario, you would have 3 Docker containers:
 
 ### Deprecated Single Page Applications guide
 
-If you want to check the previous (deprecated) documentation on adding a frontend to the same container, you can [read the deprecated guide for single page apps](https://github.com/tiangolo/uwsgi-nginx-flask-docker/blob/master/deprecated-single-page-apps-in-same-container.md).
+If you want to check the previous (deprecated) documentation on adding a frontend to the same container, you can [read the deprecated guide for single page apps](https://github.com/tiangolo/-YouTube-/blob/master/deprecated-single-page-apps-in-same-container.md).
 
 ## Quick Start for bigger projects structured as a Python package
 
@@ -713,7 +713,7 @@ It also means that it won't use additional configurations from files in `/etc/ng
 include /etc/nginx/conf.d/*.conf;
 ```
 
-If you want to add a custom `/app/nginx.conf` file but don't know where to start from, you can use [the `nginx.conf` used for the tests](https://github.com/tiangolo/uwsgi-nginx-flask-docker/blob/master/tests/test_02_app/custom_nginx_app/app/nginx.conf) and customize it or modify it further.
+If you want to add a custom `/app/nginx.conf` file but don't know where to start from, you can use [the `nginx.conf` used for the tests](https://github.com/tiangolo/-YouTube-/blob/master/tests/test_02_app/custom_nginx_app/app/nginx.conf) and customize it or modify it further.
 
 ## Technical details
 
@@ -957,47 +957,47 @@ You can click the "watch" button at the top right and select "Releases only" to 
 
 #### Internal
 
-* ⬆ Bump docker/setup-buildx-action from 1 to 3. PR [#351](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/351) by [@dependabot[bot]](https://github.com/apps/dependabot).
-* ⬆ Bump docker/build-push-action from 2 to 5. PR [#350](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/350) by [@dependabot[bot]](https://github.com/apps/dependabot).
-* ⬆ Bump actions/setup-python from 4 to 5. PR [#349](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/349) by [@dependabot[bot]](https://github.com/apps/dependabot).
-* 👷 Update issue-manager.yml GitHub Action permissions. PR [#357](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/357) by [@tiangolo](https://github.com/tiangolo).
-* 🔧  Add GitHub templates for discussions and issues, and security policy. PR [#354](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/354) by [@alejsdev](https://github.com/alejsdev).
-* 🔧 Update `latest-changes.yml`. PR [#348](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/348) by [@alejsdev](https://github.com/alejsdev).
+* ⬆ Bump docker/setup-buildx-action from 1 to 3. PR [#351](https://github.com/tiangolo/-YouTube-/pull/351) by [@dependabot[bot]](https://github.com/apps/dependabot).
+* ⬆ Bump docker/build-push-action from 2 to 5. PR [#350](https://github.com/tiangolo/-YouTube-/pull/350) by [@dependabot[bot]](https://github.com/apps/dependabot).
+* ⬆ Bump actions/setup-python from 4 to 5. PR [#349](https://github.com/tiangolo/-YouTube-/pull/349) by [@dependabot[bot]](https://github.com/apps/dependabot).
+* 👷 Update issue-manager.yml GitHub Action permissions. PR [#357](https://github.com/tiangolo/-YouTube-/pull/357) by [@tiangolo](https://github.com/tiangolo).
+* 🔧  Add GitHub templates for discussions and issues, and security policy. PR [#354](https://github.com/tiangolo/-YouTube-/pull/354) by [@alejsdev](https://github.com/alejsdev).
+* 🔧 Update `latest-changes.yml`. PR [#348](https://github.com/tiangolo/-YouTube-/pull/348) by [@alejsdev](https://github.com/alejsdev).
 
 ### 2.1.0
 
 #### Features
 
-* ✨ Add support for multiarch builds, including ARM (e.g. Mac M1). PR [#347](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/347) by [@tiangolo](https://github.com/tiangolo).
+* ✨ Add support for multiarch builds, including ARM (e.g. Mac M1). PR [#347](https://github.com/tiangolo/-YouTube-/pull/347) by [@tiangolo](https://github.com/tiangolo).
 
 #### Refactors
 
-* 🔥 Remove Alpine support. PR [#345](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/345) by [@tiangolo](https://github.com/tiangolo).
+* 🔥 Remove Alpine support. PR [#345](https://github.com/tiangolo/-YouTube-/pull/345) by [@tiangolo](https://github.com/tiangolo).
 
 #### Docs
 
-* ✏️ Fix typo in README. PR [#316](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/316) by [@cclauss](https://github.com/cclauss).
-* 📝 Update test badge in `README.md`. PR [#346](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/346) by [@alejsdev](https://github.com/alejsdev).
+* ✏️ Fix typo in README. PR [#316](https://github.com/tiangolo/-YouTube-/pull/316) by [@cclauss](https://github.com/cclauss).
+* 📝 Update test badge in `README.md`. PR [#346](https://github.com/tiangolo/-YouTube-/pull/346) by [@alejsdev](https://github.com/alejsdev).
 
 #### Upgrades
 
-* ⬆️ Bump flask from 2.2.3 to 2.2.5 in /docker-images. PR [#327](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/327) by [@dependabot[bot]](https://github.com/apps/dependabot).
-* ⬆️ Bump flask from 2.2.2 to 2.2.3. PR [#321](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/321) by [@dependabot[bot]](https://github.com/apps/dependabot).
+* ⬆️ Bump flask from 2.2.3 to 2.2.5 in /docker-images. PR [#327](https://github.com/tiangolo/-YouTube-/pull/327) by [@dependabot[bot]](https://github.com/apps/dependabot).
+* ⬆️ Bump flask from 2.2.2 to 2.2.3. PR [#321](https://github.com/tiangolo/-YouTube-/pull/321) by [@dependabot[bot]](https://github.com/apps/dependabot).
 
 #### Internal
 
-* 👷 Update latest-changes GitHub Action. PR [#335](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/335) by [@tiangolo](https://github.com/tiangolo).
-* ⬆️ Update mypy requirement from ^0.991 to ^1.1. PR [#322](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/322) by [@dependabot[bot]](https://github.com/apps/dependabot).
-* ⬆️ Update black requirement from ^22.10 to ^23.1. PR [#319](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/319) by [@dependabot[bot]](https://github.com/apps/dependabot).
-* ⬆️ Bump actions/setup-python from 4.3.0 to 4.5.0. PR [#318](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/318) by [@dependabot[bot]](https://github.com/apps/dependabot).
-* 👷 Update token for latest changes. PR [#326](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/326) by [@tiangolo](https://github.com/tiangolo).
-* 👷 Add GitHub Action for Docker Hub description. PR [#313](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/313) by [@tiangolo](https://github.com/tiangolo).
-* ⬆ Bump actions/setup-python from 4.7.1 to 5.0.0. PR [#338](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/338) by [@dependabot[bot]](https://github.com/apps/dependabot).
-* ⬆ Bump peter-evans/dockerhub-description from 3 to 4. PR [#341](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/341) by [@dependabot[bot]](https://github.com/apps/dependabot).
-* ⬆ Bump tiangolo/issue-manager from 0.4.0 to 0.5.0. PR [#342](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/342) by [@dependabot[bot]](https://github.com/apps/dependabot).
-* 👷 Update dependabot. PR [#336](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/336) by [@tiangolo](https://github.com/tiangolo).
-* ⬆️ Bump actions/setup-python from 4.5.0 to 4.7.1. PR [#333](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/333) by [@dependabot[bot]](https://github.com/apps/dependabot).
-* ⬆️ Bump actions/checkout from 3 to 4. PR [#332](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/332) by [@dependabot[bot]](https://github.com/apps/dependabot).
+* 👷 Update latest-changes GitHub Action. PR [#335](https://github.com/tiangolo/-YouTube-/pull/335) by [@tiangolo](https://github.com/tiangolo).
+* ⬆️ Update mypy requirement from ^0.991 to ^1.1. PR [#322](https://github.com/tiangolo/-YouTube-/pull/322) by [@dependabot[bot]](https://github.com/apps/dependabot).
+* ⬆️ Update black requirement from ^22.10 to ^23.1. PR [#319](https://github.com/tiangolo/-YouTube-/pull/319) by [@dependabot[bot]](https://github.com/apps/dependabot).
+* ⬆️ Bump actions/setup-python from 4.3.0 to 4.5.0. PR [#318](https://github.com/tiangolo/-YouTube-/pull/318) by [@dependabot[bot]](https://github.com/apps/dependabot).
+* 👷 Update token for latest changes. PR [#326](https://github.com/tiangolo/-YouTube-/pull/326) by [@tiangolo](https://github.com/tiangolo).
+* 👷 Add GitHub Action for Docker Hub description. PR [#313](https://github.com/tiangolo/-YouTube-/pull/313) by [@tiangolo](https://github.com/tiangolo).
+* ⬆ Bump actions/setup-python from 4.7.1 to 5.0.0. PR [#338](https://github.com/tiangolo/-YouTube-/pull/338) by [@dependabot[bot]](https://github.com/apps/dependabot).
+* ⬆ Bump peter-evans/dockerhub-description from 3 to 4. PR [#341](https://github.com/tiangolo/-YouTube-/pull/341) by [@dependabot[bot]](https://github.com/apps/dependabot).
+* ⬆ Bump tiangolo/issue-manager from 0.4.0 to 0.5.0. PR [#342](https://github.com/tiangolo/-YouTube-/pull/342) by [@dependabot[bot]](https://github.com/apps/dependabot).
+* 👷 Update dependabot. PR [#336](https://github.com/tiangolo/-YouTube-/pull/336) by [@tiangolo](https://github.com/tiangolo).
+* ⬆️ Bump actions/setup-python from 4.5.0 to 4.7.1. PR [#333](https://github.com/tiangolo/-YouTube-/pull/333) by [@dependabot[bot]](https://github.com/apps/dependabot).
+* ⬆️ Bump actions/checkout from 3 to 4. PR [#332](https://github.com/tiangolo/-YouTube-/pull/332) by [@dependabot[bot]](https://github.com/apps/dependabot).
 
 ### 2.0.0
 
@@ -1012,70 +1012,70 @@ Highlights of this release:
 
 #### Features
 
-* ✨ Add support for Python 3.11. PR [#312](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/312) by [@tiangolo](https://github.com/tiangolo).
-* ✨ Add support for Python 3.10. PR [#253](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/253) by [@tiangolo](https://github.com/tiangolo).
-* ♻ Add pip flag --no-cache-dir to reduce disk size used. PR [#242](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/242) by [@tiangolo](https://github.com/tiangolo).
-* ✨ Add Python 3.9 image. PR [#232](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/232) by [@tiangolo](https://github.com/tiangolo).
+* ✨ Add support for Python 3.11. PR [#312](https://github.com/tiangolo/-YouTube-/pull/312) by [@tiangolo](https://github.com/tiangolo).
+* ✨ Add support for Python 3.10. PR [#253](https://github.com/tiangolo/-YouTube-/pull/253) by [@tiangolo](https://github.com/tiangolo).
+* ♻ Add pip flag --no-cache-dir to reduce disk size used. PR [#242](https://github.com/tiangolo/-YouTube-/pull/242) by [@tiangolo](https://github.com/tiangolo).
+* ✨ Add Python 3.9 image. PR [#232](https://github.com/tiangolo/-YouTube-/pull/232) by [@tiangolo](https://github.com/tiangolo).
 
 #### Breaking Changes
 
-* 🔥 Deprecate and remove Python 3.6. PR [#304](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/304) by [@tiangolo](https://github.com/tiangolo).
-* 🔥 Remove support for Python 2.7. PR [#246](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/246) by [@tiangolo](https://github.com/tiangolo).
+* 🔥 Deprecate and remove Python 3.6. PR [#304](https://github.com/tiangolo/-YouTube-/pull/304) by [@tiangolo](https://github.com/tiangolo).
+* 🔥 Remove support for Python 2.7. PR [#246](https://github.com/tiangolo/-YouTube-/pull/246) by [@tiangolo](https://github.com/tiangolo).
 
 #### Upgrades
 
-* ⬆️ Bump flask from 2.0.1 to 2.2.2 in /docker-images. PR [#296](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/296) by [@dependabot[bot]](https://github.com/apps/dependabot).
-* ⬆️ Upgrade Flask to the latest version to support Python 3.6. PR [#301](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/301) by [@tiangolo](https://github.com/tiangolo).
-* ⬆️ Upgrade Nginx and Alpine (in the base images). PR [#283](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/283) by [@tiangolo](https://github.com/tiangolo).
+* ⬆️ Bump flask from 2.0.1 to 2.2.2 in /docker-images. PR [#296](https://github.com/tiangolo/-YouTube-/pull/296) by [@dependabot[bot]](https://github.com/apps/dependabot).
+* ⬆️ Upgrade Flask to the latest version to support Python 3.6. PR [#301](https://github.com/tiangolo/-YouTube-/pull/301) by [@tiangolo](https://github.com/tiangolo).
+* ⬆️ Upgrade Nginx and Alpine (in the base images). PR [#283](https://github.com/tiangolo/-YouTube-/pull/283) by [@tiangolo](https://github.com/tiangolo).
 
 #### Docs
 
-* ✏️ Fix typo: otherwhise -> otherwise in README. PR [#211](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/211) by [@timgates42](https://github.com/timgates42).
-* 📝 Add note to discourage Alpine with Python. PR [#247](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/247) by [@tiangolo](https://github.com/tiangolo).
-* 📝 Add Kubernetes warning, when to use this image. PR [#245](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/245) by [@tiangolo](https://github.com/tiangolo).
-* ✏️ ️Fix typo duplicate "Note" in Readme. PR [#243](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/243) by [@tiangolo](https://github.com/tiangolo).
-* Fix example for Python 3.8. PR [#186](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/186) by [@ericboucher](https://github.com/ericboucher).
+* ✏️ Fix typo: otherwhise -> otherwise in README. PR [#211](https://github.com/tiangolo/-YouTube-/pull/211) by [@timgates42](https://github.com/timgates42).
+* 📝 Add note to discourage Alpine with Python. PR [#247](https://github.com/tiangolo/-YouTube-/pull/247) by [@tiangolo](https://github.com/tiangolo).
+* 📝 Add Kubernetes warning, when to use this image. PR [#245](https://github.com/tiangolo/-YouTube-/pull/245) by [@tiangolo](https://github.com/tiangolo).
+* ✏️ ️Fix typo duplicate "Note" in Readme. PR [#243](https://github.com/tiangolo/-YouTube-/pull/243) by [@tiangolo](https://github.com/tiangolo).
+* Fix example for Python 3.8. PR [#186](https://github.com/tiangolo/-YouTube-/pull/186) by [@ericboucher](https://github.com/ericboucher).
 
 #### Internal
 
-* ⬆️ Update autoflake requirement from ^1.3.1 to ^2.0.0. PR [#307](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/307) by [@dependabot[bot]](https://github.com/apps/dependabot).
-* ⬆️ Update black requirement from ^20.8b1 to ^22.10. PR [#308](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/308) by [@dependabot[bot]](https://github.com/apps/dependabot).
-* ⬆️ Update docker requirement from ^5.0.3 to ^6.0.1. PR [#309](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/309) by [@dependabot[bot]](https://github.com/apps/dependabot).
-* ⬆️ Update mypy requirement from ^0.971 to ^0.991. PR [#310](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/310) by [@dependabot[bot]](https://github.com/apps/dependabot).
-* ⬆️ Upgrade CI OS. PR [#311](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/311) by [@tiangolo](https://github.com/tiangolo).
-* 🔧 Update Dependabot config. PR [#306](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/306) by [@tiangolo](https://github.com/tiangolo).
-* 🔥 Remove Travis backup file. PR [#254](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/254) by [@tiangolo](https://github.com/tiangolo).
-* ⬆️ Bump tiangolo/issue-manager from 0.2.0 to 0.4.0. PR [#234](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/234) by [@dependabot[bot]](https://github.com/apps/dependabot).
-* 👷 Add scheduled CI. PR [#303](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/303) by [@tiangolo](https://github.com/tiangolo).
-* 👷 Add alls-green GitHub Action. PR [#302](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/302) by [@tiangolo](https://github.com/tiangolo).
-* ⬆️ Bump actions/setup-python from 4.2.0 to 4.3.0. PR [#299](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/299) by [@dependabot[bot]](https://github.com/apps/dependabot).
-* ⬆️ Update black requirement from ^19.10b0 to ^20.8b1. PR [#236](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/236) by [@dependabot[bot]](https://github.com/apps/dependabot).
-* ⬆️ Update docker requirement from ^4.2.0 to ^5.0.3. PR [#250](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/250) by [@dependabot[bot]](https://github.com/apps/dependabot).
-* ⬆️ Update isort requirement from ^4.3.21 to ^5.8.0. PR [#237](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/237) by [@dependabot[bot]](https://github.com/apps/dependabot).
-* ⬆️ Update pytest requirement from ^5.4.1 to ^7.0.1. PR [#270](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/270) by [@dependabot[bot]](https://github.com/apps/dependabot).
-* ⬆️ Bump actions/checkout from 2 to 3.1.0. PR [#298](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/298) by [@dependabot[bot]](https://github.com/apps/dependabot).
-* ⬆️ Update mypy requirement from ^0.770 to ^0.971. PR [#292](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/292) by [@dependabot[bot]](https://github.com/apps/dependabot).
-* ⬆️ Bump actions/setup-python from 1 to 4.2.0. PR [#293](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/293) by [@dependabot[bot]](https://github.com/apps/dependabot).
-* 👷 Run tests only on PRs or when pushing on master to avoid double CI. PR [#284](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/284) by [@tiangolo](https://github.com/tiangolo).
-* 👷 Update Latest Changes GitHub Action. PR [#241](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/241) by [@tiangolo](https://github.com/tiangolo).
-* 👷 Add Dependabot and external dependencies to get automated upgrade PRs. PR [#233](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/233) by [@tiangolo](https://github.com/tiangolo).
-* 👷 Add GitHub Action latest-changes. PR [#210](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/210) by [@tiangolo](https://github.com/tiangolo).
+* ⬆️ Update autoflake requirement from ^1.3.1 to ^2.0.0. PR [#307](https://github.com/tiangolo/-YouTube-/pull/307) by [@dependabot[bot]](https://github.com/apps/dependabot).
+* ⬆️ Update black requirement from ^20.8b1 to ^22.10. PR [#308](https://github.com/tiangolo/-YouTube-/pull/308) by [@dependabot[bot]](https://github.com/apps/dependabot).
+* ⬆️ Update docker requirement from ^5.0.3 to ^6.0.1. PR [#309](https://github.com/tiangolo/-YouTube-/pull/309) by [@dependabot[bot]](https://github.com/apps/dependabot).
+* ⬆️ Update mypy requirement from ^0.971 to ^0.991. PR [#310](https://github.com/tiangolo/-YouTube-/pull/310) by [@dependabot[bot]](https://github.com/apps/dependabot).
+* ⬆️ Upgrade CI OS. PR [#311](https://github.com/tiangolo/-YouTube-/pull/311) by [@tiangolo](https://github.com/tiangolo).
+* 🔧 Update Dependabot config. PR [#306](https://github.com/tiangolo/-YouTube-/pull/306) by [@tiangolo](https://github.com/tiangolo).
+* 🔥 Remove Travis backup file. PR [#254](https://github.com/tiangolo/-YouTube-/pull/254) by [@tiangolo](https://github.com/tiangolo).
+* ⬆️ Bump tiangolo/issue-manager from 0.2.0 to 0.4.0. PR [#234](https://github.com/tiangolo/-YouTube-/pull/234) by [@dependabot[bot]](https://github.com/apps/dependabot).
+* 👷 Add scheduled CI. PR [#303](https://github.com/tiangolo/-YouTube-/pull/303) by [@tiangolo](https://github.com/tiangolo).
+* 👷 Add alls-green GitHub Action. PR [#302](https://github.com/tiangolo/-YouTube-/pull/302) by [@tiangolo](https://github.com/tiangolo).
+* ⬆️ Bump actions/setup-python from 4.2.0 to 4.3.0. PR [#299](https://github.com/tiangolo/-YouTube-/pull/299) by [@dependabot[bot]](https://github.com/apps/dependabot).
+* ⬆️ Update black requirement from ^19.10b0 to ^20.8b1. PR [#236](https://github.com/tiangolo/-YouTube-/pull/236) by [@dependabot[bot]](https://github.com/apps/dependabot).
+* ⬆️ Update docker requirement from ^4.2.0 to ^5.0.3. PR [#250](https://github.com/tiangolo/-YouTube-/pull/250) by [@dependabot[bot]](https://github.com/apps/dependabot).
+* ⬆️ Update isort requirement from ^4.3.21 to ^5.8.0. PR [#237](https://github.com/tiangolo/-YouTube-/pull/237) by [@dependabot[bot]](https://github.com/apps/dependabot).
+* ⬆️ Update pytest requirement from ^5.4.1 to ^7.0.1. PR [#270](https://github.com/tiangolo/-YouTube-/pull/270) by [@dependabot[bot]](https://github.com/apps/dependabot).
+* ⬆️ Bump actions/checkout from 2 to 3.1.0. PR [#298](https://github.com/tiangolo/-YouTube-/pull/298) by [@dependabot[bot]](https://github.com/apps/dependabot).
+* ⬆️ Update mypy requirement from ^0.770 to ^0.971. PR [#292](https://github.com/tiangolo/-YouTube-/pull/292) by [@dependabot[bot]](https://github.com/apps/dependabot).
+* ⬆️ Bump actions/setup-python from 1 to 4.2.0. PR [#293](https://github.com/tiangolo/-YouTube-/pull/293) by [@dependabot[bot]](https://github.com/apps/dependabot).
+* 👷 Run tests only on PRs or when pushing on master to avoid double CI. PR [#284](https://github.com/tiangolo/-YouTube-/pull/284) by [@tiangolo](https://github.com/tiangolo).
+* 👷 Update Latest Changes GitHub Action. PR [#241](https://github.com/tiangolo/-YouTube-/pull/241) by [@tiangolo](https://github.com/tiangolo).
+* 👷 Add Dependabot and external dependencies to get automated upgrade PRs. PR [#233](https://github.com/tiangolo/-YouTube-/pull/233) by [@tiangolo](https://github.com/tiangolo).
+* 👷 Add GitHub Action latest-changes. PR [#210](https://github.com/tiangolo/-YouTube-/pull/210) by [@tiangolo](https://github.com/tiangolo).
 
 ### 1.4.0
 
-* Add [GitHub Sponsors](https://github.com/sponsors/tiangolo) button. PR [#177](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/177).
+* Add [GitHub Sponsors](https://github.com/sponsors/tiangolo) button. PR [#177](https://github.com/tiangolo/-YouTube-/pull/177).
 * Add Python 3.8 and Alpine with Python 3.8. This also includes all the recent updates of the parent image, like:
     * Latest version of Nginx, `1.17.10`.
     * Latest version of Debian, Buster.
     * Latest version of Alpine, `3.11`.
-    * PR [#176](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/176).
-* Remove support for Python 3.5. PR [#175](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/175).
+    * PR [#176](https://github.com/tiangolo/-YouTube-/pull/176).
+* Remove support for Python 3.5. PR [#175](https://github.com/tiangolo/-YouTube-/pull/175).
 * Refactor build setup:
     * Move to GitHub actions.
     * Re-use and simplify code and configs.
     * Simplify and update tests.
     * Remove deprecated `-index` sufix tags.
-    * PR [#173](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/173).
+    * PR [#173](https://github.com/tiangolo/-YouTube-/pull/173).
 
 ### 1.3.0
 
@@ -1089,24 +1089,24 @@ Highlights of this release:
 
 ### 1.2.1
 
-* Add note about static path in bigger projects. PR [#150](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/150) by [@reka169](https://github.com/reka169).
-* Fix missing import in example. PR [#141](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/141) by [@Boyu1997](https://github.com/Boyu1997).
+* Add note about static path in bigger projects. PR [#150](https://github.com/tiangolo/-YouTube-/pull/150) by [@reka169](https://github.com/reka169).
+* Fix missing import in example. PR [#141](https://github.com/tiangolo/-YouTube-/pull/141) by [@Boyu1997](https://github.com/Boyu1997).
 
 ### 1.2.0
 
-* Refactor tests to use env vars and add image tags for each build date, like `tiangolo/uwsgi-nginx-flask:python3.8-2019-10-14`. PR [#154](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/154).
-* Upgrade Travis. PR [#135](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/135).
+* Refactor tests to use env vars and add image tags for each build date, like `tiangolo/uwsgi-nginx-flask:python3.8-2019-10-14`. PR [#154](https://github.com/tiangolo/-YouTube-/pull/154).
+* Upgrade Travis. PR [#135](https://github.com/tiangolo/-YouTube-/pull/135).
 
 ### 1.1.0
 
-* Move `/start.sh` and `/app/prestart.sh` functionality to parent image. [PR #134](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/134).
+* Move `/start.sh` and `/app/prestart.sh` functionality to parent image. [PR #134](https://github.com/tiangolo/-YouTube-/pull/134).
 
 ### 1.0.0
 
 2019-02-02:
 
-* The Nginx configurations are generated dynamically from the entrypoint, instead of modifying pre-existing files. [PR #50 in the parent image `uwsgi-nginx`](https://github.com/tiangolo/uwsgi-nginx-docker/pull/50) and [PR #121](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/121).
-* Support for a completely custom `/app/nginx.conf` file that overrides the generated one. [PR #51 in the parent image `uwsgi-nginx`](https://github.com/tiangolo/uwsgi-nginx-docker/pull/51) and [PR #122](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/122).
+* The Nginx configurations are generated dynamically from the entrypoint, instead of modifying pre-existing files. [PR #50 in the parent image `uwsgi-nginx`](https://github.com/tiangolo/uwsgi-nginx-docker/pull/50) and [PR #121](https://github.com/tiangolo/-YouTube-/pull/121).
+* Support for a completely custom `/app/nginx.conf` file that overrides the generated one. [PR #51 in the parent image `uwsgi-nginx`](https://github.com/tiangolo/uwsgi-nginx-docker/pull/51) and [PR #122](https://github.com/tiangolo/-YouTube-/pull/122).
 
 2019-01-01:
 
@@ -1124,17 +1124,17 @@ Highlights of this release:
 
 2018-09-22:
 
-* New Python 3.7 images, based on standard Debian and Alpine Linux. All the documentation and project templates have been updated to use Python 3.7 by default. Thanks to [desaintmartin](https://github.com/desaintmartin) in [this PR](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/82).
+* New Python 3.7 images, based on standard Debian and Alpine Linux. All the documentation and project templates have been updated to use Python 3.7 by default. Thanks to [desaintmartin](https://github.com/desaintmartin) in [this PR](https://github.com/tiangolo/-YouTube-/pull/82).
 
 2018-06-22:
 
-* You can now use `NGINX_WORKER_CONNECTIONS` to set the maximum number of Nginx worker connections and `NGINX_WORKER_OPEN_FILES` to set the maximum number of open files. Thanks to [ronlut](https://github.com/ronlut) in [this PR](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/56).
+* You can now use `NGINX_WORKER_CONNECTIONS` to set the maximum number of Nginx worker connections and `NGINX_WORKER_OPEN_FILES` to set the maximum number of open files. Thanks to [ronlut](https://github.com/ronlut) in [this PR](https://github.com/tiangolo/-YouTube-/pull/56).
 
 2018-06-22:
 
 Improvements from parent image:
 
-* Make uWSGI require an app to run, instead of going in "full dynamic mode" while there was an error. Supervisord doesn't terminate itself but tries to restart uWSGI and shows the errors. Uses `need-app` as suggested by [luckydonald](https://github.com/luckydonald) in [this comment](https://github.com/tiangolo/uwsgi-nginx-flask-docker/issues/3#issuecomment-321991279).
+* Make uWSGI require an app to run, instead of going in "full dynamic mode" while there was an error. Supervisord doesn't terminate itself but tries to restart uWSGI and shows the errors. Uses `need-app` as suggested by [luckydonald](https://github.com/luckydonald) in [this comment](https://github.com/tiangolo/-YouTube-/issues/3#issuecomment-321991279).
 
 * Correctly handled graceful shutdown of uWSGI and Nginx. Thanks to [desaintmartin](https://github.com/desaintmartin) in [this PR](https://github.com/tiangolo/uwsgi-nginx-docker/pull/30).
 
@@ -1148,7 +1148,7 @@ It's now possible to set the number of Nginx worker processes with the environme
 
 2017-12-10:
 
-* Added support for `/app/prestart.sh` script to run arbitrary code before starting the app (for example, Alembic - SQLAlchemy migrations). The [documentation for the `/app/prestart.sh` is in the main README](https://github.com/tiangolo/uwsgi-nginx-flask-docker#custom-appprestartsh).
+* Added support for `/app/prestart.sh` script to run arbitrary code before starting the app (for example, Alembic - SQLAlchemy migrations). The [documentation for the `/app/prestart.sh` is in the main README](https://github.com/tiangolo/-YouTube-#custom-appprestartsh).
 * `/app` is part of the `PYTHONPATH` environment variable. That allows global imports from several places, easier Alembic integration, etc.
 
 2017-12-08: Now you can configure which port the container should listen on, using the environment variable `LISTEN_PORT` thanks to [tmshn](https://github.com/tmshn) in [this PR](https://github.com/tiangolo/uwsgi-nginx-docker/pull/16).
